@@ -87,3 +87,7 @@ MIT. Copyright (c) 2026 RBL Industries LLC. See [LICENSE](LICENSE).
 - [unicode-codepoint-breakdown](https://github.com/0xelitesystem/unicode-codepoint-breakdown) - what each code point actually is, once the text is recovered.
 - [character-encoding-utf8-basics-reference](https://github.com/0xelitesystem/character-encoding-utf8-basics-reference) - why UTF-8 looks the way it does.
 - [unicode-and-normalization-reference](https://github.com/0xelitesystem/unicode-and-normalization-reference) - NFC, NFD, and why a combining acute is two bytes.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
